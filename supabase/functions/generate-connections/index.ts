@@ -10,6 +10,7 @@ import type { AIRequest, AIResponse } from "../_shared/ai/provider.ts";
 import {
   CONNECT_PROMPT_VERSION,
   CONNECT_SYSTEM_PROMPT,
+  buildConnectUserPrompt,
 } from "../_shared/ai/prompts.ts";
 
 const corsHeaders = {
@@ -850,14 +851,7 @@ serve(async (req: Request) => {
         {
           role: "user",
           content:
-            "Find meaningful conceptual connections " +
-            "between these saved learning resources. " +
-            "Use the provided passage IDs for evidence:\n\n" +
-            JSON.stringify(
-              resourcePayload,
-              null,
-              2
-            ),
+            buildConnectUserPrompt(resourcePayload),
         },
       ],
       temperature: 0.2,
