@@ -4,7 +4,7 @@
 
 Curio is an AI-powered knowledge discovery and interactive learning platform designed to help curious individuals move beyond passive information consumption towards deeper understanding, active learning and conceptual discovery.
 
-[Live Product](https://curio-blond-chi.vercel.app/login)
+[Live Product](https://curio-blond-chi.vercel.app/login) · [Full Product Case Study](https://periwinkle-pajama-444.notion.site/Explore-the-full-case-study-43033cf6aad880468fd4c4d316d72866)
 
 > The current MVP is a desktop-first, limited-access deployment.
 
@@ -194,6 +194,20 @@ These findings represent directional early evidence rather than established prod
 - Multi-format resource support.
 
 ---
+## Product Documentation
+
+The complete product case study and supporting documentation cover the end-to-end product development lifecycle:
+
+- Product strategy and problem discovery
+- MVP Product Requirements Document
+- Information Architecture & User Flows
+- MVP Prioritization & Product Decisions
+- AI Prompt Experimentation & Evaluation
+- User Testing & Iterations
+- Technical Architecture & AI System Design
+
+[Explore the Full Product Case Study](https://periwinkle-pajama-444.notion.site/Explore-the-full-case-study-43033cf6aad880468fd4c4d316d72866)
+
 
 ## Product Vision
 
